@@ -1,3 +1,6 @@
+
+![image](https://github.com/jamesCasiple/WebDev-training/assets/142644441/5d1cc3ec-97e5-491b-b292-5b4864fb05a9)
+
 # Our Charter
 ## Our Vision
 
